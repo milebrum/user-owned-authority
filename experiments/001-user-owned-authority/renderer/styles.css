@@ -1,0 +1,17 @@
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; color: #1d2320; background: #f3f5f3; }
+main { display: grid; grid-template-columns: minmax(320px, 2fr) 3fr; gap: 24px; max-width: 1200px; margin: 0 auto; padding: 24px; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+h1 { font-size: 22px; } h2 { font-size: 18px; } h3 { font-size: 16px; }
+small, .banner, form p { color: #56615b; font-weight: normal; font-size: 13px; }
+.app { background: #fff; border: 2px dashed #9aa89f; padding: 16px 24px; align-self: start; overflow-wrap: anywhere; }
+textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; }
+button { font: inherit; padding: 4px 12px; }
+ul, ol { padding-left: 0; list-style: none; }
+li { padding: 8px 0; border-top: 1px solid #dde3df; }
+code { font-size: 12px; overflow-wrap: anywhere; }
+.class { font-size: 12px; border: 1px solid #9aa89f; padding: 0 6px; }
+.activity { font-size: 13px; max-height: 420px; overflow: auto; }
+.denied, [role="alert"] { color: #a12b1f; }
+.summary { white-space: pre-wrap; }
+.use { margin: 8px 0 0 16px; }
+.revoke { margin: 8px 0; padding: 8px 12px; border: 1px solid #a12b1f; }

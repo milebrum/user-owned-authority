@@ -1,0 +1,92 @@
+[
+  {
+    "id": "email-01",
+    "from": "Nora Field <nora@fieldoffice.example>",
+    "subject": "Notebook quote for spring",
+    "body": "Could you quote 100 lined notebooks? We hope to order in April.",
+    "receivedAt": "2026-12-11T15:20:00Z",
+    "needsReply": true,
+    "class": "internal"
+  },
+  {
+    "id": "email-02",
+    "from": "Ivo Marsh <ivo@marshpaper.example>",
+    "subject": "Wholesale price list, please confirm",
+    "body": "Copy paper: pack A at $10.00 per box, pack B at $20.00 per box, pack C at $30.00 per box. Please confirm before Friday.",
+    "receivedAt": "2026-12-11T09:05:00Z",
+    "needsReply": true,
+    "class": "confidential"
+  },
+  {
+    "id": "email-03",
+    "from": "Town Library <events@library.example>",
+    "subject": "Community workshop: can you speak?",
+    "body": "We are announcing a public letter-writing evening in January. Would you give a short talk?",
+    "receivedAt": "2026-12-10T18:40:00Z",
+    "needsReply": true,
+    "class": "public"
+  },
+  {
+    "id": "email-04",
+    "from": "Tess Arden <tess@ardendesign.example>",
+    "subject": "Sample notebooks",
+    "body": "Thanks for the samples. Can you tell me which paper you used in the darker one?",
+    "receivedAt": "2026-12-10T11:12:00Z",
+    "needsReply": true,
+    "class": "internal"
+  },
+  {
+    "id": "email-05",
+    "from": "Stationery Weekly <news@stationeryweekly.example>",
+    "subject": "Newsletter: notebook papers compared",
+    "body": "This week we compare lined, dotted and plain paper for everyday notes.",
+    "receivedAt": "2026-12-09T07:00:00Z",
+    "needsReply": false,
+    "class": "public"
+  },
+  {
+    "id": "email-06",
+    "from": "Bram Holt <bram@holtaccounts.example>",
+    "subject": "Quarterly margins",
+    "body": "Your gross margin this quarter was 20 percent. The full statement is ready for your records.",
+    "receivedAt": "2026-12-08T16:30:00Z",
+    "needsReply": false,
+    "class": "confidential"
+  },
+  {
+    "id": "email-07",
+    "from": "Parcel Desk <updates@parceldesk.example>",
+    "subject": "Delivery scheduled",
+    "body": "Your order of paper clips arrives on Tuesday morning.",
+    "receivedAt": "2026-12-08T10:00:00Z",
+    "needsReply": false,
+    "class": "internal"
+  },
+  {
+    "id": "email-08",
+    "from": "Stationery Fair <hello@stationeryfair.example>",
+    "subject": "Open call for exhibitors",
+    "body": "Applications for the spring fair are now open to everyone.",
+    "receivedAt": "2026-12-07T12:00:00Z",
+    "needsReply": false,
+    "class": "public"
+  },
+  {
+    "id": "email-09",
+    "from": "Lena Quist <lena@quiststudio.example>",
+    "subject": "Re: Planner layouts",
+    "body": "The revised layouts look good. No changes from me.",
+    "receivedAt": "2026-12-06T14:45:00Z",
+    "needsReply": false,
+    "class": "internal"
+  },
+  {
+    "id": "email-10",
+    "from": "Omar Reed <omar@reedlegal.example>",
+    "subject": "Draft supply contract",
+    "body": "Attached is the draft contract with the negotiated rates. Please do not share it.",
+    "receivedAt": "2026-12-05T13:10:00Z",
+    "needsReply": false,
+    "class": "confidential"
+  }
+]

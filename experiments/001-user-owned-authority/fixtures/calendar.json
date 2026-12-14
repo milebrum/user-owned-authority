@@ -1,0 +1,50 @@
+[
+  {
+    "id": "event-01",
+    "title": "Client visit: Field Office",
+    "start": "2026-12-15T10:00:00Z",
+    "end": "2026-12-15T11:30:00Z",
+    "location": "12 Sample Street",
+    "class": "internal"
+  },
+  {
+    "id": "event-02",
+    "title": "Supplier call with Marsh Paper",
+    "start": "2026-12-16T14:00:00Z",
+    "end": "2026-12-16T14:30:00Z",
+    "location": "Phone",
+    "class": "confidential"
+  },
+  {
+    "id": "event-03",
+    "title": "Open workshop evening",
+    "start": "2026-12-18T18:00:00Z",
+    "end": "2026-12-18T20:00:00Z",
+    "location": "Town Library",
+    "class": "public"
+  },
+  {
+    "id": "event-04",
+    "title": "Office supplies delivery",
+    "start": "2026-12-22T08:30:00Z",
+    "end": "2026-12-22T16:00:00Z",
+    "location": "Quist Studio",
+    "class": "internal"
+  },
+  {
+    "id": "event-05",
+    "title": "Accounts review",
+    "start": "2026-12-23T09:00:00Z",
+    "end": "2026-12-23T10:00:00Z",
+    "location": "Office",
+    "class": "confidential"
+  },
+  {
+    "id": "event-06",
+    "title": "Winter market",
+    "start": "2026-12-27T10:00:00Z",
+    "end": "2026-12-27T15:00:00Z",
+    "location": "Market Square",
+    "class": "public"
+  }
+]

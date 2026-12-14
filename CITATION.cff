@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it using this metadata."
+title: "User-owned authority for AI-generated software. Experiment 001: Authority survives software evolution"
+type: software
+authors:
+  - given-names: Milena
+    family-names: Brum Fajardo
+repository-code: "https://github.com/milebrum/user-owned-authority"
+license: Apache-2.0
+abstract: >-
+  A restricted research prototype in which an independent, deterministic runtime mediates what declarative
+  applications may read, do and disclose, and keeps that authority under the user's control while the applications
+  change. Data, sending and disclosure are synthetic or simulated, and a deterministic stub stands in for an AI model.

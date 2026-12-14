@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+.vite/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Private files
+private/
+
+# Local agent settings
+.claude/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Working copy of the synthetic data, created from fixtures/ on first start
+experiments/*/data/
+experiments/*/data.incomplete-*/
+
+# Runtime state (grants, activity log, generated apps)
+experiments/*/state/*
+!experiments/*/state/.gitkeep
